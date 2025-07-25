@@ -4,7 +4,7 @@ To get started with Thyseus, install the core library:
 npm install thyseus
 ```
 
-# Transformer Setup
+## Transformer Setup
 
 > [!NOTE]
 >	The official Thyseus transformer is available as a (Vite-compatible)
@@ -28,7 +28,7 @@ npm install typescript @thyseus/rollup-plugin-thyseus
 
 ...and configure.
 
-- Rollup
+**Rollup**
 ```ts filename="vite.config.ts" {2,5}
 import { defineConfig } from 'vite';
 import { thyseusPlugin } from '@thyseus/rollup-plugin-thyseus';
@@ -38,7 +38,7 @@ export default defineConfig({
 });
 ```
 
-- Vite
+**Vite**
 ```ts filename="rollup.config.js" {1,2,7,8}
 import thyseusPlugin from 'thyseus-plugin';
 import typescript from 'rollup-plugin-typescript2';
